@@ -37,4 +37,4 @@ Download `Cloud_FinOps_Dashboard.pbix` and open it in Power BI Desktop.
 
 ## Author
 
-Heer Patel
+Divy Patel
